@@ -1,0 +1,6 @@
+include README.md
+include requirements.txt
+include prompts/anki_prompt.txt
+recursive-include prompts *.txt
+global-exclude __pycache__
+global-exclude *.py[co]
